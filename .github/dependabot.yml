@@ -11,6 +11,7 @@ updates:
     exclude-paths:
       - "docs/"
       - "tests/"
+    open-pull-requests-limit: 10
     groups:
       python-dependencies:
         patterns: ['*']
